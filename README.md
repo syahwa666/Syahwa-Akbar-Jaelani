@@ -14,11 +14,11 @@ Graphic designer freelance sejak 2024, berpengalaman menjual desain premade seca
 
 | Karya | Keterangan |
 |---|---|
-| ![Valley Dreams Set](karya/karya-1-valley-set.jpg) | Valley Dreams — set desain apparel |
-| ![Saint Vanity Set](karya/karya-2-saint-set.jpg) | Saint Vanity — set desain apparel |
-| ![Saint Vanity Bomber](karya/karya-3-saint-bomber.jpg) | Saint Vanity — bomber jacket |
-| ![Hidden Season](karya/karya-4-hidden-season.jpg) | Hidden Season |
-| ![Valley Dreams Rugby Polo](karya/karya-5-valley-rugby.jpg) | Valley Dreams — rugby polo |
+| ![Valley Dreams Set](karya-1-valley-set.jpg) | Valley Dreams — set desain apparel |
+| ![Saint Vanity Set](karya-2-saint-set.jpg) | Saint Vanity — set desain apparel |
+| ![Saint Vanity Bomber](karya-3-saint-bomber.jpg) | Saint Vanity — bomber jacket |
+| ![Hidden Season](karya-4-hidden-season.jpg) | Hidden Season |
+| ![Valley Dreams Rugby Polo](karya-5-valley-rugby.jpg) | Valley Dreams — rugby polo |
 
 ## Keahlian
 
