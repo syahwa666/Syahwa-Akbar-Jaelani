@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syahwa Akbar Jaelani — Graphic Designer</title>
+<style>
+  :root{
+    --bg:#0a0a0a; --panel:#131313; --line:#2a2a2a;
+    --text:#f2f2f2; --muted:#a8a8a8; --chrome:#d9d9d9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:'Segoe UI',Arial,Helvetica,sans-serif;line-height:1.6}
+  a{color:var(--chrome)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 48px;text-align:center;border-bottom:1px solid var(--line)}
+  header .role{letter-spacing:4px;text-transform:uppercase;color:var(--muted);font-size:13px;margin-bottom:14px}
+  header h1{font-size:42px;font-weight:800;letter-spacing:1px;
+    background:linear-gradient(180deg,#ffffff 20%,#9a9a9a 55%,#e8e8e8 80%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  header .loc{color:var(--muted);margin-top:10px;font-size:15px}
+  .btn{display:inline-block;margin-top:26px;padding:12px 26px;border:1px solid var(--chrome);
+    color:#0a0a0a;background:var(--chrome);font-weight:700;text-decoration:none;border-radius:4px}
+  .btn:hover{background:transparent;color:var(--chrome)}
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:20px;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;color:var(--chrome)}
+  section p{color:#d6d6d6;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .card img{width:100%;height:300px;object-fit:cover;display:block}
+  .card .cap{padding:12px 14px}
+  .card .cap b{display:block;font-size:15px}
+  .card .cap span{color:var(--muted);font-size:13px}
+  ul.skills{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+  ul.skills li{border:1px solid var(--line);background:var(--panel);padding:8px 14px;border-radius:20px;font-size:14px}
+  .contact p{margin-bottom:8px}
+  footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:560px){header h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="role">Graphic Designer</div>
+    <h1>SYAHWA AKBAR JAELANI</h1>
+    <div class="loc">Garut, Jawa Barat — Indonesia</div>
+    <a class="btn" href="Portofolio-Syahwa-Akbar-Jaelani.pdf">Download Portofolio (PDF)</a>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Graphic designer freelance pada 2024–2026, berpengalaman menjual desain premade secara online. Terbiasa mengolah konten visual — pengolahan gambar, komposisi, warna, dan tipografi — serta menyiapkan file final yang siap publikasi dengan target dan deadline yang konsisten. Alat utama yang saya gunakan adalah IbisPaint X.</p>
+  </section>
+
+  <section>
+    <h2>Karya Pilihan</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="karya/karya-1-valley-set.jpg" alt="Valley Dreams Set">
+        <div class="cap"><b>Valley Dreams — Set</b><span>Set desain apparel</span></div>
+      </div>
+      <div class="card">
+        <img src="karya/karya-2-saint-set.jpg" alt="Saint Vanity Set">
+        <div class="cap"><b>Saint Vanity — Set</b><span>Set desain apparel</span></div>
+      </div>
+      <div class="card">
+        <img src="karya/karya-3-saint-bomber.jpg" alt="Saint Vanity Bomber">
+        <div class="cap"><b>Saint Vanity — Bomber</b><span>Desain bomber jacket</span></div>
+      </div>
+      <div class="card">
+        <img src="karya/karya-4-hidden-season.jpg" alt="Hidden Season">
+        <div class="cap"><b>Hidden Season</b><span>Desain apparel</span></div>
+      </div>
+      <div class="card">
+        <img src="karya/karya-5-valley-rugby.jpg" alt="Valley Dreams Rugby Polo">
+        <div class="cap"><b>Valley Dreams — Rugby Polo</b><span>Desain rugby polo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Keahlian</h2>
+    <ul class="skills">
+      <li>Desain Grafis &amp; Ilustrasi Digital</li>
+      <li>IbisPaint X</li>
+      <li>Desain Apparel / Fashion Graphics</li>
+      <li>Komposisi, Warna &amp; Tipografi</li>
+      <li>Pengelolaan Katalog Desain</li>
+      <li>Copywriting Konten Media Sosial</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Kontak</h2>
+    <p>Email: <a href="mailto:syahwaakbarjaelani@gmail.com">syahwaakbarjaelani@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/62895364369809">+62 895-3643-69809</a></p>
+  </section>
+
+  <footer>© 2026 Syahwa Akbar Jaelani</footer>
+
+</div>
+</body>
+</html>
