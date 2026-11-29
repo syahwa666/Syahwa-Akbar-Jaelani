@@ -32,4 +32,4 @@ Semua karya dapat dilihat lengkap di dalam file portofolio (PDF) di atas.
 
 - Email: syahwaakbarjaelani@gmail.com
 - WhatsApp: +62 895-3643-69809
-- Portofolio web: https://muse.ai/s/portofolio-syahwa-akbar-jaelani-sxg6xkr3wbxvbxy/D_b5JWfNz5_ZOjLhMDLJjKGG5kx7slfib-XkZB-piyI
+- Portofolio web: https://syahwa666.github.io/Syahwa-Akbar-Jaelani/
