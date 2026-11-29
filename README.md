@@ -8,17 +8,17 @@ Graphic designer freelance sejak 2024, berpengalaman menjual desain premade seca
 
 ## Portofolio Lengkap (PDF)
 
-📄 [Portofolio-Syahwa-Akbar-Jaelani.pdf](./Portofolio-Syahwa-Akbar-Jaelani.pdf)
+📄 [Portofolio Syahwa.pdf](./Portofolio%20Syahwa.pdf)
 
 ## Karya Pilihan
 
-| Karya | Keterangan |
-|---|---|
-| ![Valley Dreams Set](karya-1-valley-set.jpg) | Valley Dreams — set desain apparel |
-| ![Saint Vanity Set](karya-2-saint-set.jpg) | Saint Vanity — set desain apparel |
-| ![Saint Vanity Bomber](karya-3-saint-bomber.jpg) | Saint Vanity — bomber jacket |
-| ![Hidden Season](karya-4-hidden-season.jpg) | Hidden Season |
-| ![Valley Dreams Rugby Polo](karya-5-valley-rugby.jpg) | Valley Dreams — rugby polo |
+- **Valley Dreams — Set** — set desain apparel
+- **Saint Vanity — Set** — set desain apparel
+- **Saint Vanity — Bomber** — desain bomber jacket
+- **Hidden Season** — desain apparel
+- **Valley Dreams — Rugby Polo** — desain rugby polo
+
+Semua karya dapat dilihat lengkap di dalam file portofolio (PDF) di atas.
 
 ## Keahlian
 
